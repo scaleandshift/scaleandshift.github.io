@@ -1,0 +1,6 @@
+# Added to Chirpy's own English text. Chirpy takes a sidebar page's browser title
+# from here, so each custom page in _tabs needs an entry: <title in lowercase>: <title>
+tabs:
+  portfolio: Portfolio
+  open source: Open Source
+  contact: Contact

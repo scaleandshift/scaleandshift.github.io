@@ -1,0 +1,20 @@
+{% comment %}
+  Before the Chirpy theme, each tag was a section of the Tags page (/tags/#llm).
+  Send those old links to the tag's own page (/tags/llm/).
+{% endcomment %}
+{% if page.layout == 'tags' %}
+  <script>
+    (function () {
+      const pages = {
+        {% for tag in site.tags %}
+          {% assign slug = tag[0] | slugify %}
+          {{ slug | jsonify }}: {{ slug | url_encode | prepend: '/tags/' | append: '/' | relative_url | jsonify }},
+        {% endfor %}
+      };
+      const slug = location.hash.slice(1);
+      if (Object.hasOwn(pages, slug)) {
+        location.replace(pages[slug]);
+      }
+    })();
+  </script>
+{% endif %}

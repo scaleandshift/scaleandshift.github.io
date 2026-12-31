@@ -12,7 +12,8 @@ plugins:
 lang: en
 
 # Change to your timezone › https://zones.arilyn.cc
-timezone:
+# Post dates are shown in this timezone to every visitor (see _includes/datetime.html)
+timezone: UTC
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
