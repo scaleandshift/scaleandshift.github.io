@@ -8,6 +8,8 @@ My blog, built with [Jekyll](https://jekyllrb.com) and the
 - Sidebar icons and Contact page links: `_data/contact.yml`
 - Portfolio and Open Source links: `_data/portfolio.yml`, `_data/open_source.yml`
 - Site settings (title, tagline, avatar): `_config.yml`
+- Logo: `avatar` in `_config.yml`; tab and app icons: `assets/img/favicons/`;
+  other logos (and the original): `assets/img/logos/`
 
 ## Run locally
 
