@@ -1,0 +1,28 @@
+# Your links: the icons at the bottom of the sidebar, and the Contact page.
+# Fill in `url`. An entry with an empty `url` is hidden.
+# Keep `type` capitalised: the theme treats lowercase "github"/"twitter"/"email"
+# specially and would ignore `url`.
+
+- type: GitHub
+  icon: "fab fa-github"
+  url: https://github.com/raman-r-4978
+
+- type: LinkedIn
+  icon: "fab fa-linkedin"
+  url: https://www.linkedin.com/in/raman-r-a02b8810a/
+
+- type: Twitter
+  icon: "fa-brands fa-x-twitter"
+  url: https://x.com/raman_4334
+
+- type: Email
+  icon: "fas fa-envelope"
+  url: # mailto:you@example.com
+
+- type: Stack Overflow
+  icon: "fab fa-stack-overflow"
+  url:
+
+- type: RSS
+  icon: "fas fa-rss"
+  url: /feed.xml

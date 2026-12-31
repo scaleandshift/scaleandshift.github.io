@@ -2,7 +2,8 @@
 layout: post
 title: "AI Agents and Reasoning: Thoughts and Insights"
 date: 2025-03-19
-categories: ["llm", "agents", "llm-reasoning", "ai"]
+categories: [AI]
+tags: [llm, agents, llm-reasoning, ai]
 ---
 
 This blog shares insights and discussions on AI agents and reasoning based on conversations with colleagues and friends.
