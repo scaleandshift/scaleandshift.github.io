@@ -1,28 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-  {% include head.html %}
-  <body>
-    <main>
-      {% include header.html %} {% include bio.html %}
-      <section class="articles">
-        {% for post in site.posts %}
-        <article class="article">
-          <h2 class="article-title">
-            <a href="{{site.baseurl}}{{post.url}}"> {{post.title}} </a>
-          </h2>
-          <small class="date">{{post.date | date_to_string}}</small>
-          <div class="categories">
-            {% for c in post.categories %}
-            <a href="#!" data-base-url="{{site.baseurl}}" class="category"
-              >{{c}}</a
-            >
-            {% endfor %}
-          </div>
-        </article>
-        {%endfor%}
-      </section>
-      {% include footer.html %}
-    </main>
-    {% include category-modal.html%}
-  </body>
-</html>
+---
+layout: default
+---
+<section class="bio">
+  <img src="{{ site.data.author.dp }}" alt="" width="72" height="72" />
+  <div>
+    <h1>{{ site.description }}</h1>
+    {% for c in site.data.author.contact %}<a href="{{ c.url }}">{{ c.title }}</a> {% endfor %}
+  </div>
+</section>
+<ul class="posts">
+  {% for post in site.posts %}
+  <li>
+    <time>{{ post.date | date: "%-d %b %Y" }}</time>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
