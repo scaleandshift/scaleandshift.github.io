@@ -2,7 +2,8 @@
 layout: post
 title: Are We Just Chasing The Scores? - The Reality of LLM Evaluation
 date: 2025-02-17
-categories: ["llm", "llm-evaluation", "ai"]
+categories: [AI]
+tags: [llm, llm-evaluation, ai]
 ---
 
 AI, particularly in the realm of Large Language Models (LLMs), is advancing at breakneck speed. We've witnessed astonishing capabilities emerge, from generating human-quality text to writing code and answering complex questions. But are we truly understanding these powerful tools, or are we getting caught up in a numbers game?

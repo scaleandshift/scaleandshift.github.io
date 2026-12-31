@@ -1,0 +1,13 @@
+{%- assign filled = include.links | where_exp: "link", "link.url" -%}
+{%- if filled.size > 0 %}
+<ul>
+  {%- for link in filled %}
+  <li>
+    <a href="{{ link.url | relative_url }}">{{ link.title | default: link.type }}</a>
+    {%- if link.description %}: {{ link.description }}{% endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p>Coming soon.</p>
+{%- endif %}

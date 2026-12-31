@@ -2,7 +2,8 @@
 layout: post
 title: "Bias is Good (Inductively Speaking): Decoding the 'Why'"
 date: 2025-03-06
-categories: ["ml", "machine-learning", "ai", "inductive-bias"]
+categories: [Machine Learning]
+tags: [ml, machine-learning, ai, inductive-bias]
 ---
 
 ## Understanding Inductive Bias: The "Why" Behind
