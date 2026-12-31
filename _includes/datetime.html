@@ -1,0 +1,19 @@
+<!--
+  Overrides Chirpy's date snippet. The theme adds a `data-ts` attribute, which its
+  JavaScript uses to redraw the date in the visitor's timezone, so a post dated
+  March 19 shows as March 18 in the Americas. Without it, the date stays as built.
+-->
+
+{% assign df_strftime = site.data.locales[include.lang].df.post.strftime | default: '%d/%m/%Y' %}
+
+<time
+  {% if include.class %}
+    class="{{ include.class }}"
+  {% endif %}
+  {% if include.tooltip %}
+    data-bs-toggle="tooltip" data-bs-placement="bottom"
+    data-bs-title="{{ include.date | date: '%a, %b %e, %Y' }}"
+  {% endif %}
+>
+  {{ include.date | date: df_strftime }}
+</time>
