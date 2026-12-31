@@ -1,0 +1,14 @@
+---
+import Links from "../components/Links.astro";
+import { SITE } from "../config";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Profile">
+  <section class="hero">
+    <img src={SITE.avatar} alt="" width="80" height="80" />
+    <h1>{SITE.author}</h1>
+    <p>{SITE.description}</p>
+    <Links />
+  </section>
+</Layout>

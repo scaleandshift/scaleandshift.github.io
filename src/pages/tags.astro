@@ -1,0 +1,15 @@
+---
+import PostList from "../components/PostList.astro";
+import Layout from "../layouts/Layout.astro";
+import { posts, tags } from "../posts";
+---
+
+<Layout title="Tags">
+  <h1>Tags</h1>
+  {tags.map((tag) => (
+    <section>
+      <h2 id={tag}>#{tag}</h2>
+      <PostList posts={posts.filter((p) => p.data.categories.includes(tag))} />
+    </section>
+  ))}
+</Layout>

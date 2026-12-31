@@ -1,0 +1,5 @@
+---
+import { SITE } from "../config";
+---
+
+<p class="links">{Object.entries(SITE.links).map(([name, url]) => <a href={url}>{name}</a>)}</p>

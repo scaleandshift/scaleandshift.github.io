@@ -1,0 +1,21 @@
+---
+import { render } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import { excerpt, formatDate, posts } from "../../posts";
+
+export const getStaticPaths = () => posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<Layout title={post.data.title} description={excerpt(post)}>
+  <article>
+    <h1>{post.data.title}</h1>
+    <p class="meta">
+      <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+      {post.data.categories.map((tag) => <a href={`/tags/#${tag}`}>#{tag}</a>)}
+    </p>
+    <Content />
+  </article>
+</Layout>
